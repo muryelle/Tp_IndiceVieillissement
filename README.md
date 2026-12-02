@@ -264,8 +264,4 @@ Associer les résultats aux contours départementaux, puis réaliser une seconde
    - Carte 1 : indice de vieillissement des communes de France métropolitaine.
    - Carte 2 : indice de vieillissement des départements de France métropolitaine.
 2. **Un court commentaire géographique** répondant aux trois questions d'analyse.
-<<<<<<< HEAD
 
-
-=======
->>>>>>> 227b707 (Mise à jour des données)
