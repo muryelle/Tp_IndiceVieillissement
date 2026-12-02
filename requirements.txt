@@ -1,0 +1,13 @@
+pandas
+numpy
+requests
+geopandas
+shapely
+pyogrio
+pyarrow
+matplotlib
+mapclassify
+seaborn
+openpyxl
+jupyterlab
+py7zr
