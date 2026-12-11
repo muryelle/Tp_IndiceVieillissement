@@ -265,3 +265,13 @@ Associer les résultats aux contours départementaux, puis réaliser une seconde
    - Carte 2 : indice de vieillissement des départements de France métropolitaine.
 2. **Un court commentaire géographique** répondant aux trois questions d'analyse.
 
+## Auteurs
+
+- **Murielle HOUNGAN**
+
+## Contribuer
+
+Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou à proposer une pull request.
+
+## Licence
+
